@@ -31,7 +31,7 @@ def test_health():
 
 def test_page_accueil():
     r = client.get("/")
-    assert r.status_code == 200 and "Ahmed boudriga" in r.text
+    assert r.status_code == 200 and "Ahmed boudriga 5ds" in r.text
 
 
 def test_refuse_sans_code():
