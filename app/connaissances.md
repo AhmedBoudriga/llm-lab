@@ -1,4 +1,4 @@
-# Connaissances de l'assistant de Polytechnique Sousse
+<img width="1864" height="478" alt="image" src="https://github.com/user-attachments/assets/6aae085d-d30c-441a-94f7-97fe04e85948" /># Connaissances de l'assistant de Polytechnique Sousse
 
 > Source : pages publiques de www.polytecsousse.tn, consultées le 13 novembre 2026. À faire valider par l'école.
 > Règles du fichier : un titre « ## » par thème, un paragraphe par information, une ligne vide entre deux paragraphes.
@@ -127,3 +127,7 @@ Le site annonce environ 3 000 diplômés, 250 enseignants-chercheurs, 400 projet
 ## Inscription
 
 La pré-inscription se fait en ligne sur www.polytecsousse.tn, rubrique « Admission ». Vous indiquez vos coordonnées, votre niveau d'études, votre spécialité, votre établissement et la formation souhaitée, puis vous validez.
+
+## Événements
+
+L'école organise une session d'examens TEF, TEF Canada, TEFAQ et DFP le 14 novembre 2026, de 8 h à 16 h.
